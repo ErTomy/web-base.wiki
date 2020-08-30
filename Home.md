@@ -8,3 +8,6 @@ Esta es la estructura base para montar webs con funcionalidades básicas que deb
 * Buscador de páginas.
 * Redirección de rutas.
 * Depuración de las páginas mostrando un mensaje de error en caso de no existir la ruta, la plantilla, algún include o variable.
+* Incluir comentarios en las páginas
+* Trackeo de enlaces 
+* Validación de formularios
