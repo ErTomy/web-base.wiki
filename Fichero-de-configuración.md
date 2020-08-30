@@ -1,5 +1,15 @@
 En el fichero **config.php** tendremos definidas las siguientes constantes:
-* **BASE_URL**: especifica la ruta base de la web
-* **DEBUG**: indica si está activado o no la depuración de las páginas
-* **CACHE**: indica el número de segundos que cacheará las páginas, en caso de estar a 0 no las cacheara
-* **ERROR_404**: plantilla que se cargará cuando no exista una ruta
+
+* BASE_URL: constante que identifica la url base de la web
+* DEBUG: activa o desactiva la depuración de rutas, plantillas y variables
+* CACHE: tiempo de cache de las páginas en segundos
+* ERROR_404: página por defecto cuando no encuentra la ruta
+* LANG: el metadato lang que se añade a la cabecera
+* LOCALITY: el metadato locality que se añade a la cabecera
+* AUTHOR: el metadato author que se añade a la cabecera
+* ORGANIZATION: el metadato organization que se añade a la cabecera
+* ICON: el favicon que tendra la web
+* FROM: email remitente de los correos que se mandan
+* SECRET: clave por la que se generarán los tokens usados en los formularios
+* ADMINUSER: usuario para acceder al administrador
+* ADMINPASS: contraseña para acceder al administrador
