@@ -22,7 +22,7 @@ Después debemos incluir el formulario de inserción de comentarios de la siguie
 <div id="<?php echo $form->divOK; ?>"></div>
 ```
 
-Después para poder mostrar los comentarios se incluiría el siguiente código en la plantilla:
+Después para poder mostrar los comentarios validados se incluiría el siguiente código en la plantilla:
 
 ```php
 <?php $comentarios = $form->comentarios(); ?>
@@ -39,4 +39,4 @@ Número de comentarios: <?php echo count($comentarios); ?>
 </ul>
 ```
 
-
+Al insertar un formulario se genera un fichero json en la carpeta **comentarios** con el nombre de la ruta de la página y el parámetro **validate** a false para que no se muestre directamente en el listado de la página. Se deberá acceder al administrador para gestionar los comentarios.
