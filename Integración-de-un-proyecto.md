@@ -27,20 +27,27 @@ Desde aquí podremos administrar las páginas del CMS, para ello nos aparecerá 
 * Sitemap priority: prioridad que se le dará a la página en el sitemap.xml
 * Sitemap frequency: frecuencia que se le dará a la página en el sitemap.xml
 
-A parte podemos definir parámetros, que son variables locales de la página. Si añadimos una variable, le asignamos un nombre y su valor con lo que en la plantilla podremos mostrarla de la siguiente forma:
+A parte podemos definir parámetros, que son variables locales de la página. Si añadimos una variable, le asignamos un nombre y su valor con lo que en la plantilla podremos mostrarla de la siguiente forma (usamos el ejemplo del parámetro de la imagen de arriba):
 
 `<?php echo $this->parametro; ?>`
 
-
-
-
-
-
-
-
 #### Redirecciones ####
+
+Sirve para realizar redirecciones "HTTP/1.1 301 Moved Permanently" , para ello nos aparece un listado de las rutas antiguas y a donde deben redirigir
+
 #### Variables ####
+
+Existe la posibilidad de definir variables generales para toda la web, para ellos las definiremos en este apartado y luego desde cualquier plantilla podremos obtener su valor con el siguiente código:
+
+` <?php echo $this->__var('nombre_de_la_variable'); ?>`
+
 #### Comentarios ####
+
+Si tenemos integrado el sistema de comentarios en las páginas, aquí nos aparecerá un listado de todas las páginas con el total de comentarios y el numero de comentarios pendientes de validar para que se muestren en la web. Una vez seleccionada la página nos aparecerá u listado de los comentarios pudiendo modificarlos para su publicación:
+
+![imagen](https://user-images.githubusercontent.com/8307389/217868499-16b91ae4-7f78-47f5-974c-ac490a09bc52.png)
+
 #### Estadísticas enlaces ####
 
+Por ultimo tendremos las estadísticas de los enlaces en los que tengamos activado el trackeo, pudiendo filtrar por año y mes
 
